@@ -1,5 +1,4 @@
 import { CopyButton } from "@/components/CopyButton";
-import { Toolkit } from "@/components/Toolkit";
 import {
   buildSpecText,
   links,
@@ -156,9 +155,6 @@ export default function Home() {
           })}
         </div>
       </section>
-
-      {/* 5. Take-home Toolkit */}
-      <Toolkit />
 
       <footer className="border-t border-neutral-800 py-10 text-sm text-neutral-500">
         Built live with Princeton Agility · Persona → Scenario → Experience
