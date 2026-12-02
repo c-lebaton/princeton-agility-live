@@ -24,6 +24,8 @@ No slides. The experiment *is* the event. We'll show that Agile fundamentals (ps
 5. **Build loops:** ship your top cards live (card → branch → PR → Preview → "would you merge this?" → live)
 6. **Retro + takeaways**
 
+**Timebox:** steps 1–6 fit in a 45-minute core. If the room stays engaged, keep running step 5, one card per loop, until the 5:30 PM PT close. Every loop must end live or back in the backlog, never half-built.
+
 ## Initial backlog (Trello → Prioritized)
 1. **Header:** Today's event info and plan for the day; move the current page lower as "Session 1 — dry run" ← start here
 2. **Resources:** today's tools and Caleb's products, with links
