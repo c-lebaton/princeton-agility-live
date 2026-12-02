@@ -2,7 +2,7 @@
 
 # Princeton Agility: Live AI Experiment
 
-This repo is built live in front of an audience (Scrum Masters and Agile Coaches) on screen share. Read `docs/prompts/v2-session-2.md` for full context.
+This repo is built live in front of an audience (Scrum Masters and Agile Coaches) on screen share. Kickoff prompt for the live event: `docs/prompts/v3-kickoff.md` (v1 and v2 are kept for comparison).
 
 ## Rules for every change
 - Never commit to `main`. One Trello card → one `feat/...` branch → one PR. Humans merge.
