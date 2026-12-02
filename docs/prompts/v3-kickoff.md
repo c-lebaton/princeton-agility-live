@@ -18,7 +18,7 @@ No slides. The experiment *is* the event. We'll show that Agile fundamentals (ps
 
 ## Plan for the day
 1. **Hook:** the 3D pedal board story
-2. **Tour:** this page and today's tools (Zoom → Trello → Claude Code → GitHub → Vercel)
+2. **Tour + staging:** this page, today's tools (Zoom → Trello → Claude Code → GitHub → Vercel), and the prep behind them. We open PR #3 (workshop rules, prompts, templates) and merge it live: before any work, the AI gets its working agreements. You can stage this yourself, and the page will show you how.
 3. **First build:** this page rewrites its own header for today
 4. **Your turn:** answer the question in Zoom chat, and we turn answers into backlog cards and vote
 5. **Build loops:** ship your top cards live (card → branch → PR → Preview → "would you merge this?" → live)
@@ -35,6 +35,7 @@ No slides. The experiment *is* the event. We'll show that Agile fundamentals (ps
 6. **Toolkit:** kickoff prompts v1 → v3, working agreements, templates (`docs/`)
 7. **Review:** the "would you merge this?" checklist
 8. **Build log:** "How this page was built"
+9. **Staging:** "How we set this up (and how you can)", a do-it-yourself setup checklist with our dry-run lessons
 
 ## First task
 Take card 1 (Header). Give your 3-bullet plan, then build it on `feat/today-header`, run the build, and open a PR that names the Trello card.
